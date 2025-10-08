@@ -1,0 +1,52 @@
+body {
+  text-align: center;
+  background-color: #222;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding-top: 50px;
+}
+
+#cookie {
+  width: 150px;
+  height: 150px;
+  background-color: peru;
+  border-radius: 50%;
+  margin: 20px auto;
+  box-shadow: inset 0 0 20px #8b4513;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#cookie:hover {
+  transform: scale(1.1);
+}
+
+#score{
+  position: relative;
+  top: 10px;
+}
+
+#message{
+  position: relative;
+  top: 5px;
+}
+
+button {
+  background-color: orange;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: darkorange;
+}
+
+h2{
+  color: white;
+  position: relative;
+  bottom: -50px;
+  font-size: 15px;
+}
